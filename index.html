@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#10201d">
+<meta name="description" content="손이 바쁠 때 말로 묻고 한 단계씩 듣는 매장 매뉴얼 견본">
+<title>모퉁이 커피 음성 매뉴얼 (견본)</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Pretendard-Bold.subset.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<p class="strip">견본 화면이에요. 넣은 내용은 이 브라우저에만 저장돼요. 말로 묻기는 브라우저 음성 인식을 써요</p>
+<header class="top">
+  <a class="brand" href="#ask">모퉁이 커피 <span>음성 매뉴얼</span></a>
+  <nav class="tabs" aria-label="화면">
+    <a href="#ask">묻기</a>
+    <a href="#glasses">안경 보기</a>
+    <a href="#manual">매뉴얼</a>
+    <a href="#log">기록</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"></main>
+<p id="toast" role="status" aria-live="polite"></p>
+<dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+<noscript><p class="noscript">이 화면은 자바스크립트를 켜야 열려요.</p></noscript>
+</body>
+</html>
